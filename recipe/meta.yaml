@@ -4,7 +4,7 @@
 
 package:
   name: r-spsutil
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: 1247f628571c046805c9b0e4acf4bd5c25fa8312974085483c1422a5e46a7b8a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
